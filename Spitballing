@@ -1,0 +1,79 @@
+Evo Chart
+Exp, Fire, Water, Plant, Earth, Metal
+
+Slime1
+
+Exp: 10
+Slime2
+- Plant < 12, Water >= Plant
+Plant1
+- Plant => 12, Plant > Water 
+
+Exp: 20
+Slime3
+- Plant < 12, Water >= Plant
+Plant2
+- Plant => 12, Fire < 15, Plant > Water >= Fire 
+Fire1
+- Fire => 15, Fire > Water (Previous: Plant1)
+
+Exp: 30
+Slime4
+- Plant < 12, Water >= Plant (Pre: Slime3)
+Plant3
+- Plant => 12, Fire < 15, Plant > Water >= Fire 
+Fire2
+- Fire => 15, Fire > Water (Previous: Plant2)
+Frog1
+- Earth = 20, Metal = 20 (Previous: Fire1)
+
+Send on Expedition?
+- Set Stats increase
+- Random Event Increase
+- Items
+- Location cannot be visited twice in succession
+
+Park (EXP+1, Plant++, Water+, Metal-)
+Volcano (EXP+1, Fire++, Earth+, Water-)
+Ruins (EXP+1, Earth++, Plant+, Fire-)
+Factory (EXP+1, Metal++, Fire+, Plant-)
+Shipwreck (EXP+1, Water++, Metal+, Earth-) 	
+
+1229 x 644 (114, 60)
+
+162 x 204 (15 x 19)
+
+Observation Log:
+
+Slime 1
+The subject has been observed to have an abundance of energy, constantly dragging itself across the floor. Its innate curiosity could be attributed to
+its naivety, often prodding at objects it shouldn't. Thankfully, its gel-like body makes it impervious to most forms of Harm:
+
+Hint for Special Evo: Wood
+
+Slime 2
+The subject have started to supported itself, trying to maintain an upright posture despite its uneven weight distribution. It seems to be an attempt to be taller in order to further its reach. However, they don't seem too stable, often wobbling either from the momentum or breeze.
+
+Slime 3
+The subject has doubled in size, which unfortunately meant it was no longer able to support itself. With its stubby appendages, it has thus develop a lethargic nature, often staying in one spot instead. It has been found to be unresponsive to stimuli, preferring to take a nap instead.
+
+Slime 4
+It seems to have found a way to overcome its short appendages: Excessive Growth. It seems to be able to generate greater mass through absorption of organic matter. Once it generated enough, there is a high chance of the growth to develop consciousness, though albeit not a hive mind. The newly formed growth does seem to be in pain, but the main body seems to be unaffected by the changes, continuing to cycle of consumption and growth. 
+
+Plant 1
+A parasitic plants seems to have found it way onto the subject, draining it off its energy to fuel its growth. The host body gets smaller as time passes, soon making it incapable of movement. To compensate for the loss of mobility, the parasite grew vines, which is capable of hobbling around. If something is not done soon, the host body would soon cease to be. 
+
+Plant 2
+Through thorough consumption of the vitality of the host, the parasitic body overtakes as the main host, wrapping its vines together in a cocoon. The remains of the original body is fossilized into a platform for the vines to grow into. The measly vines have thicken and broaden into sturdy and flexible trunks, giving the subject great mobility. A pair of red light emits from the cocoon, giving theory that it undergoing a metamorphosis.
+
+Plant 3
+After sometime, a humanoid figure seem to have emerged from the cocoon. The mask on its faces seems to be a decoy as its vitals remain in its chest where the red eyes are; any damages to the body seems to be superficial as it is easily able to propagate any amount of vines to make up for the loss. Despite it developing a humanoid form, it is unlikable to mask for humans, though researchers have reported that it has been seen observing our behaviours, mimicking them at times.
+
+Fire 1
+Attempts at setting the parasite on fire was successful, albeit at a cost. The subject now displayed a constant state of lethargy, which could be attributed to the remains of the parasite, which has solidify into a iron crown. Being significantly heavier than the subject, the pressure that the subject is under has drained it of most of its energy. The crown itself is a mystery as it seems to be able to slightly warped itself based on the subject desire.
+
+Fire 2
+Long exposure to the crown has cause the crown to warp in on the host, trapping them in a steel shroud. Researchers are unable to find the original subject's body due to the overwhelming heats exuding from the core. From the heat, the subject has been able to levitate, being able to freely move in the air. Little can be observed from their behaviour as they are often seen floating in a single spot. It has been brough to our concern that the subject is capable of generating more heat if need, potentially overheating many crucial system.
+
+Frog 1
+After the incorporation of steel and metal, the crown was forcibly warped into a frog-like mask by the subject. The reason for the shape is unknown though the subject has taken a liking to the shape. It developed the ability to levitate and has hidden itself behind the mask and shroud. Little can be observed from the behaviour, though it does see to enjoy its new form. Future research is needed to understand the subject. 
